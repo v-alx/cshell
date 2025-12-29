@@ -2,6 +2,10 @@
 
 Small shell built in C for learning purposes. 
 
+
+https://github.com/user-attachments/assets/fec88be8-95c8-4788-890f-fbaeea46e784
+
+
 ## What it does
 - Runs external commands resolved via `$PATH`.
 - Provides builtins: `exit`, `echo`, `pwd`, `cd`, `type`, `history`.
